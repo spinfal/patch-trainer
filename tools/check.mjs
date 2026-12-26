@@ -37,7 +37,8 @@ if (result.hooked && values.eval) {
 }
 if (result.hooked && values.shot) {
   await frame().locator('button.opener').evaluate(b => b.click());
-  await page.waitForTimeout(500);
+  await frame().locator('.panel').waitFor();
+  await page.waitForTimeout(4000); // software rendering is slow to repaint
   await page.screenshot({ path: values.shot, timeout: 60000 });
 }
 await browser.close();
