@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "patch trainer",
+  "version": "0.2.0",
+  "description": "singleplayer mod menus for supported games on patch.gg",
+  "minimum_chrome_version": "138",
+  "permissions": ["userScripts", "storage", "alarms"],
+  "host_permissions": [
+    "https://patch.gg/*",
+    "https://*.patchusercontent.com/*",
+    "https://api.github.com/repos/spinfal/patch-trainer/*",
+    "https://raw.githubusercontent.com/spinfal/patch-trainer/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    { "matches": ["https://patch.gg/*"], "js": ["relay.js"], "run_at": "document_start" }
+  ],
+  "action": { "default_title": "patch trainer", "default_popup": "popup/popup.html" }
+}

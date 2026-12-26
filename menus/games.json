@@ -1,0 +1,12 @@
+{
+  "games": [
+    {
+      "key": "too-many-lemons",
+      "name": "Too Many Lemons",
+      "path": "jakey/too-many-lemons",
+      "id": "01a28aae-88f1-77fb-b8b8-39445b496382",
+      "tested": "1.0.11",
+      "features": ["cash", "auto sell", "unlocks", "boosts", "fly + noclip", "teleport", "save backup"]
+    }
+  ]
+}

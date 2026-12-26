@@ -1,0 +1,33 @@
+name: request a mod menu
+description: ask for a menu for a patch.gg game
+title: "menu request: "
+labels: ["menu request"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: game link
+      placeholder: https://patch.gg/play/owner/game
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: game id
+      description: filled in by the extension. leave it if you don't know it.
+  - type: input
+    id: version
+    attributes:
+      label: game version
+  - type: textarea
+    id: wants
+    attributes:
+      label: what cheats do you want?
+      placeholder: infinite money, fly, unlock everything
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: check this first
+      options:
+        - label: this game can be played alone (no menus for online multiplayer)
+          required: true
