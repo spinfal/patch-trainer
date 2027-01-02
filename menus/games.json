@@ -15,6 +15,14 @@
       "id": "01a2abbb-da8c-7461-9e06-a8ff79d7d005",
       "tested": "0.24.1",
       "features": ["cash", "unlocks", "sea progress", "game speed", "fly + noclip", "teleport", "save backup"]
+    },
+    {
+      "key": "eat-the-earth",
+      "name": "Eat the Earth",
+      "path": "jakey/eat-the-earth",
+      "id": "01a2ae2c-cee2-72d3-b6d4-d6b4f2daf2d9",
+      "tested": "1.3.13",
+      "features": ["upgrade points", "unlocks", "bite size", "size", "world tour skip", "fly + noclip", "teleport", "save backup"]
     }
   ]
 }
