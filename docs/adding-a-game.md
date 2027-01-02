@@ -6,7 +6,7 @@ a menu is two things: an entry in `menus/games.json` and a file at `menus/games/
 ```json
 { "key": "my-game", "name": "My Game", "path": "owner/my-game", "id": "<game uuid>", "tested": "1.0.0", "features": ["cash", "fly"] }
 ```
-the id and version are in the play page's data, right after `"player":{"id":`.
+the id and version are in the play page's data, inside `"player":{`.
 
 ## 2. the menu file
 ```js

@@ -56,7 +56,7 @@ export async function sync() {
 export async function live(path) {
   const html = await (await get(`https://patch.gg/play/${path}`)).text();
   const data = [...html.matchAll(/self\.__next_f\.push\(\[1,("(?:\\.|[^"\\])*")\]\)/g)].map(m => JSON.parse(m[1])).join('');
-  const at = data.indexOf('"player":{"id"');
+  const at = data.indexOf('"player":{');
   if (at < 0) return null;
   const field = name => data.slice(at).match(new RegExp(`"${name}":"([^"]*)"`))?.[1] ?? '';
   return { id: field('id'), name: field('name'), version: field('version') };
