@@ -23,7 +23,7 @@
 
   function patch(p) {
     const names = {
-      refresh: p.find(/\{state:\w+,opt:\w+,[^{}]*?refresh:([\w$]+),save:[\w$]+,start:\(\)/),
+      refresh: p.find(/\{state:\w+,opt:\w+,[^{}]*?refresh:([\w$]+),save:[\w$]+,[^{}]*?start:\(\)/),
       snap: p.find(/\.write\(([\w$]+)\(\)\)\}catch/),
       items: p.find(/([\w$]+)=\[\["twist","Hand juicer"/),
       mods: p.find(/([\w$]+)=\[\["Deep sides"/),

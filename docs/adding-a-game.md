@@ -65,6 +65,9 @@ npm run check -- my-game --eval "window.__MYGAME.speed = 5; window.__MYGAME.stat
 ```
 it passes when the game is hooked, ready, and no patch is missing.
 
+## 4. keep it current
+`npm run outdated` lists every game whose live version isn't the tested one. run the check on those, fix the patterns that stopped matching, then set `tested` to the new version.
+
 ## rules
 - singleplayer only. no cheats that touch other players, leaderboards or purchases
 - keep modded runs out of the creator's stats with `ui.muteStats`

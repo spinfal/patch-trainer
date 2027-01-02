@@ -2,6 +2,9 @@
   "name": "patch-trainer",
   "private": true,
   "type": "module",
-  "scripts": { "check": "node tools/check.mjs" },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "outdated": "node tools/outdated.mjs"
+  },
   "devDependencies": { "playwright": "1.63.0" }
 }
