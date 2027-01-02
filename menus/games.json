@@ -5,7 +5,7 @@
       "name": "Too Many Lemons",
       "path": "jakey/too-many-lemons",
       "id": "01a28aae-88f1-77fb-b8b8-39445b496382",
-      "tested": "1.0.11",
+      "tested": "1.0.14",
       "features": ["cash", "auto sell", "unlocks", "boosts", "fly + noclip", "teleport", "save backup"]
     },
     {
@@ -13,7 +13,7 @@
       "name": "Drain the Sea",
       "path": "ray-li/drain-the-sea",
       "id": "01a2abbb-da8c-7461-9e06-a8ff79d7d005",
-      "tested": "0.18.0",
+      "tested": "0.24.1",
       "features": ["cash", "unlocks", "sea progress", "game speed", "fly + noclip", "teleport", "save backup"]
     }
   ]
